@@ -11,6 +11,7 @@ import { AnimationPage } from './pages/AnimationPage';
 import { FlamencoPage } from './pages/FlamencoPage';
 import { OfficiantPage } from './pages/OfficiantPage';
 import { NoraPage } from './pages/NoraPage';
+import { MaquillagePage } from './pages/MaquillagePage';
 import { StoryItem } from './types';
 
 function ScrollToTop() {
@@ -104,6 +105,15 @@ function AppShell() {
           path="/nora"
           element={
             <NoraPage
+              isDarkMode={isDarkMode}
+              onOpenContact={() => setIsContactOpen(true)}
+            />
+          }
+        />
+        <Route
+          path="/maquillage"
+          element={
+            <MaquillagePage
               isDarkMode={isDarkMode}
               onOpenContact={() => setIsContactOpen(true)}
             />

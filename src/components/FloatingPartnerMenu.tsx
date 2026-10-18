@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Disc3, UtensilsCrossed, Sparkles, Music, Heart, Cake, X, Home } from 'lucide-react';
+import { Disc3, UtensilsCrossed, Sparkles, Music, Heart, Cake, Palette, X, Home } from 'lucide-react';
 import gsap from 'gsap';
 
 interface FloatingPartnerMenuProps {
@@ -73,6 +73,12 @@ export const FloatingPartnerMenu: React.FC<FloatingPartnerMenuProps> = ({
       icon: Cake,
       description: 'Wedding cakes & pâtisseries sur-mesure',
     },
+    {
+      to: '/maquillage',
+      label: 'Maquillage',
+      icon: Palette,
+      description: 'Mise en beauté mariée & invités',
+    },
   ];
 
   return (
@@ -80,7 +86,7 @@ export const FloatingPartnerMenu: React.FC<FloatingPartnerMenuProps> = ({
       {isOpen && (
         <div
           ref={panelRef}
-          className={`w-[min(92vw,280px)] rounded-2xl border backdrop-blur-xl overflow-hidden shadow-2xl ${
+          className={`w-[min(92vw,280px)] max-h-[min(65vh,520px)] flex flex-col rounded-2xl border backdrop-blur-xl overflow-hidden shadow-2xl ${
             isDarkMode
               ? 'bg-[#181714]/95 border-[#332f28] text-[#e8e4dc]'
               : 'bg-white/95 border-[#e8e4dc] text-[#2c2b29]'
@@ -100,7 +106,7 @@ export const FloatingPartnerMenu: React.FC<FloatingPartnerMenuProps> = ({
             </p>
           </div>
 
-          <nav className="p-2">
+          <nav className="p-2 overflow-y-auto overscroll-contain [scrollbar-width:thin]">
             {menuItems.map((item) => (
               <Link
                 key={item.to}
