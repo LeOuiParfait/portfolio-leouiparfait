@@ -412,7 +412,7 @@ export const MaquillagePage: React.FC<MaquillagePageProps> = ({
           variant="fade"
           className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10"
         >
-          <div className="flex items-center justify-between text-[11px] sm:text-xs font-sans-clean mb-8 sm:mb-12">
+          <div className="flex items-center justify-between text-[11px] sm:text-xs font-sans-clean mb-4 sm:mb-6">
             <Link
               to="/"
               className={`inline-flex items-center gap-2 transition-colors ${
@@ -445,7 +445,7 @@ export const MaquillagePage: React.FC<MaquillagePageProps> = ({
         </Reveal>
 
         {/* Hero principal */}
-        <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center relative z-10">
+        <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start relative z-10">
           {/* Texte */}
           <div className="text-center lg:text-left order-1">
             <p className={`${eyebrowCls} mb-3`}>
